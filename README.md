@@ -1,24 +1,24 @@
-# Winfetch Configuration
+# Winfetch configuration
 
-This repository contains my configuration for [Winfetch](https://github.com/kiedtl/winfetch), a command-line system information tool for Windows, similar to Neofetch. Winfetch displays system information in a visually appealing way.
+My [Winfetch](https://github.com/kiedtl/winfetch) setup, which prints system information in PowerShell.
 
-## Features
+## What it shows
 
-- **Customized System Info Display**: Shows essential system information such as OS, RAM, CPU, GPU, shell, and more.
-- **Custom Color Scheme**: Personalized color setup for improved aesthetics.
-- **Detailed Hardware Stats**: Enhanced output to showcase system details for easy reference.
+OS, computer, the current time (a custom line), uptime, CPU, GPU, memory, every disk and the weather. CPU, memory, disk and battery use a bar with text.
 
-## Installation
+## Install
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Ka1Thakkar/winfetch-config.git
-2. Copy the configuration files into your Winfetch directory:
-    - On Windows, this is typically located in the same directory where Winfetch is installed or in your PowerShell profile directory.
-3. Run Winfetch to see the customized output:
-  ```bash
-  winfetch
-  ```
+```powershell
+git clone https://github.com/Ka1Thakkar/winfetch-config.git
+Copy-Item winfetch-config\config.ps1 $HOME\.config\winfetch\config.ps1
+```
 
-## Customization
-You can edit the configuration file to further personalize the system info displayed. Refer to the Winfetch documentation for more customization options.
+This replaces your current config, so back it up first.
+
+The logo is an image at `~/.config/winfetch/winfetch.jpg`, which is not in this repo. Add your own there or change `$image` in `config.ps1`. An ASCII logo is in `ascii.txt`.
+
+Then run:
+
+```powershell
+winfetch
+```
